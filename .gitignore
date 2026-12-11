@@ -1,0 +1,39 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE and development tools
+.vscode/
+.idea/
+.qodo/
+.claude/
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Genesis physics simulation
+genesis-world==1.5.0
+
+# Numerical computing
+numpy==2.5.5
+
+# ROS Bridge communication
+roslibpy==2.1.0
